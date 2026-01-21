@@ -1,0 +1,217 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    list-style: none;
+}
+
+
+body{
+   background-color: rgb(73, 68, 68);
+}
+
+/*liens de navigation*/
+
+.nav-bar{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+}
+
+.nav-bar a{
+    text-decoration: none;
+    color: white;
+}
+
+.nav-bar .logo{
+    font-size: 3em;
+    font-weight: bold;
+    color: rgb(0, 195, 255);
+}
+
+.nav-bar .nav-link ul{
+    display: flex;
+}
+
+.nav-link{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    top: 7px;
+}
+
+.nav-bar .nav-link ul li{
+    margin: 0 20px;
+}
+
+#connection{
+    border: none;
+    background: none;
+    font-size: 1em;
+    font-weight: bold;
+    color: rgb(0, 195, 255);
+    margin-left: 10px;
+    height: 20px;
+}
+
+#connection:hover{
+    color: gold;
+}
+
+#card{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+/*fiche d'inscription et de connexion*/
+
+#card-head{
+    box-shadow: 0px 1px 2px gold;
+    height: 430px;
+    width: 335px;
+    position: relative;
+    bottom: 10%;
+}
+
+.show{
+    display: none;
+}
+
+.hide{
+    display: block;
+}
+
+#card-body{
+    box-shadow: 0px 1px 2px white;
+    width: 300px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    top: 60px;
+    left: 15px;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+}
+
+/*bouton pour se connecter*/
+
+#btn1{
+    position: relative;
+    width: 150px;
+    height: 50px;
+    border: 2px solid rgb(0, 195, 255);
+    color: rgb(0, 195, 255);
+    background-color: transparent;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+    font-size: 15px;
+}
+
+/*bouton pour s'inscrire*/
+
+#btn2{
+    position: relative;
+    width: 150px;
+    height: 50px;
+    border: 2px solid transparent;
+    color: rgb(0, 195, 255);
+    background-color: transparent;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+    font-size: 15px;
+}
+
+/*formulaire*/
+
+form{
+    position: relative;
+    top: 30%;
+}
+
+input{
+    color: rgb(0, 195, 255);
+    border: none;
+    outline: none;
+    border-bottom: 2px solid rgb(0, 195, 255);
+    background-color: transparent;
+}
+
+/*partie du nom de l'utilisateur*/
+
+#nom{
+    position: relative;
+    left: 20px;
+    padding: 5px;
+    width: 290px;
+}
+
+
+#nom::placeholder{
+    color: rgb(0, 195, 255);
+    position: relative;
+    bottom: 3px;
+    filter: blur(0.5px);
+}
+
+/*mot de passe de l'utilisateur*/
+
+#password{
+    position: relative;
+    left: 20px;
+    top: 30px;
+    padding: 5px;
+    width: 290px;
+}
+
+#password::placeholder{
+    color: rgb(0, 195, 255);
+    position: relative;
+    bottom: 3px;
+    filter: blur(0.5px);
+}
+
+/*pour afficher le mot de passe*/
+
+#check{
+    position: relative;
+    top: 80px;
+}
+
+label{
+    position: relative;
+    top: 55px;
+    left: 75%;
+    color: rgb(0, 195, 255);
+}
+
+/*conteneur du bouton de connexion*/
+
+#final-card{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    top: 55%;
+}
+
+/*bouton de connexion*/
+
+#btn3{
+    background-color: rgb(0, 195, 255);
+    border: none;
+    height: 40px;
+    width: 160px;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+}
